@@ -86,7 +86,6 @@ function openSheet() {
   syncAreaSelects();
   syncGeoButtons();
   if (!dialog.open) dialog.showModal();
-  syncAreaSelects();
   syncGeoButtons();
 }
 
