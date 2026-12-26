@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Rain Now SG banner</title>
+    <style>
+      /* __INTER_FONT__ is replaced with the bundled Inter font by scripts/capture.mjs */
+      @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 400 800;
+        font-display: block;
+        src: url('__INTER_FONT__') format('woff2');
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 1280px;
+        height: 640px;
+        overflow: hidden;
+        background: #f1eee6;
+        font-family: 'Inter', sans-serif;
+        color: #13211f;
+      }
+      .banner {
+        position: relative;
+        width: 1280px;
+        height: 640px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 0 0 76px;
+        background: #f1eee6;
+      }
+      .copy {
+        width: 660px;
+        position: relative;
+        z-index: 2;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 46px;
+      }
+      .mark {
+        width: 46px;
+        height: 46px;
+        border-radius: 14px;
+        background: #0b655c;
+        display: grid;
+        place-items: center;
+      }
+      .mark svg {
+        width: 25px;
+        height: 25px;
+      }
+      .brand span {
+        font-size: 25px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+      .eyebrow {
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+        color: #0b655c;
+        margin: 0 0 18px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 74px;
+        line-height: 1.02;
+        font-weight: 800;
+        letter-spacing: -0.04em;
+      }
+      .sub {
+        margin: 24px 0 0;
+        font-size: 23px;
+        line-height: 1.4;
+        font-weight: 500;
+        color: #384744;
+        max-width: 560px;
+      }
+      .url {
+        margin-top: 44px;
+        font-size: 17px;
+        font-weight: 700;
+        color: #566360;
+        letter-spacing: -0.005em;
+      }
+      .url b {
+        color: #0b655c;
+      }
+      .stage {
+        position: relative;
+        width: 470px;
+        height: 640px;
+        flex: none;
+      }
+      .disc {
+        position: absolute;
+        width: 620px;
+        height: 620px;
+        border-radius: 50%;
+        background: #0b655c;
+        opacity: 0.09;
+        right: -150px;
+        top: 70px;
+      }
+      .disc-2 {
+        position: absolute;
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        background: #0e4f8c;
+        opacity: 0.1;
+        right: 250px;
+        top: -70px;
+      }
+      .phone {
+        position: absolute;
+        left: 32px;
+        top: 64px;
+        width: 348px;
+        height: 600px;
+        border-radius: 42px;
+        background: #13211f;
+        padding: 9px;
+        box-shadow: 0 40px 70px -30px rgba(19, 33, 31, 0.55), 0 10px 24px -12px rgba(19, 33, 31, 0.35);
+        transform: rotate(2.4deg);
+      }
+      .screen {
+        width: 100%;
+        height: 100%;
+        border-radius: 34px;
+        overflow: hidden;
+        background: #f4f1ea;
+      }
+      .screen img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="banner">
+      <div class="copy">
+        <div class="brand">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.6c3.6 4.1 6.1 7.2 6.1 10.6a6.1 6.1 0 0 1-12.2 0c0-3.4 2.5-6.5 6.1-10.6Z" /></svg>
+          </span>
+          <span>Rain Now SG</span>
+        </div>
+        <p class="eyebrow">Singapore · 2-hour rain</p>
+        <h1>Will it rain on you in the next 2 hours?</h1>
+        <p class="sub">NEA forecast, the nearest rain gauge, and the best time to go out. One screen. No sign-up.</p>
+        <p class="url"><b>mohammadharrisbin.github.io/rain-now-sg</b></p>
+      </div>
+      <div class="stage">
+        <div class="disc"></div>
+        <div class="disc-2"></div>
+        <div class="phone">
+          <div class="screen">
+            <img src="mobile.png" alt="Rain Now SG running on a phone" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

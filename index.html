@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F4F1EA" />
+    <meta
+      name="description"
+      content="Will it rain on you in Singapore in the next 2 hours? NEA forecast, nearest rain gauge and the best time to go out, on one screen."
+    />
+    <title>Rain Now SG — Will it rain in the next 2 hours?</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Rain Now SG">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6c3.6 4.1 6.1 7.2 6.1 10.6a6.1 6.1 0 0 1-12.2 0c0-3.4 2.5-6.5 6.1-10.6Z"/></svg>
+          </span>
+          <span class="brand-text">Rain Now SG</span>
+        </a>
+        <button class="area-btn" id="areaBtn" type="button" data-action="open-area" hidden aria-haspopup="dialog">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span id="areaBtnLabel">Area</span>
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+      </header>
+
+      <main id="view" class="view"></main>
+
+      <footer class="foot">
+        <div class="foot-row" id="footRow" hidden>
+          <p class="foot-updated" id="footUpdated"></p>
+          <button class="btn-ghost" id="refreshBtn" type="button" data-action="refresh">Refresh</button>
+        </div>
+        <p class="foot-note">Data from NEA through data.gov.sg. Rain Now SG is not an official NEA product.</p>
+      </footer>
+    </div>
+
+    <dialog id="areaDialog" class="sheet" aria-labelledby="sheetTitle">
+      <div class="sheet-inner">
+        <div class="sheet-head">
+          <div>
+            <p class="kicker">Your area</p>
+            <h2 id="sheetTitle">Change area</h2>
+          </div>
+          <button class="icon-btn" type="button" data-action="close-area" aria-label="Close">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+          </button>
+        </div>
+        <label class="field-label" for="areaSelectDialog">NEA forecast area</label>
+        <div class="select-wrap">
+          <select id="areaSelectDialog" class="select" data-area-select></select>
+          <span class="select-caret" aria-hidden="true">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+          </span>
+        </div>
+        <div class="or"><span>or</span></div>
+        <button class="btn-outline" id="geoBtnDialog" type="button" data-action="geo">Use my location</button>
+        <p class="hint" id="geoMsgDialog" role="status"></p>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
